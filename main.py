@@ -3,7 +3,7 @@
 Best-of-5 distinct strategies + local judge filter (82/100) +
 swap-order duel won both orders. The twist: "later" redefined as
 after everyone left; self-aware, sayable to a boss, no stock
-alarm/traffic excuse.
+alarm/traffic excuse. Gate: 1-150 chars; line is 92 chars, 16 words.
 """
 import os
 from pathlib import Path
